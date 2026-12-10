@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "uniwind";
+
+@theme {
+  --color-background: #000000;
+  --color-foreground: #ffffff;
+}

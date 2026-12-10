@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "local-assistant",
+    "name": "LA",
     "slug": "local-assistant",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -11,17 +11,14 @@
       "icon": "./assets/expo.icon"
     },
     "android": {
+      "predictiveBackGestureEnabled": false,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
-    },
-    "web": {
-      "output": "server",
-      "favicon": "./assets/images/favicon.png"
+      "package": "dev.hevymask.local_assistant"
     },
     "plugins": [
       "expo-router",
@@ -37,6 +34,11 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "5b3d4c17-3a92-40c6-8aaa-c7725820b61b"
+      }
     }
   }
 }
